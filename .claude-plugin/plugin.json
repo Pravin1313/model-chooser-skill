@@ -1,0 +1,8 @@
+{
+  "name": "model-chooser",
+  "description": "Picks the right Claude model and effort level for each task, so hard work gets a strong model and simple work doesn't waste tokens.",
+  "version": "1.0.0",
+  "author": { "name": "Pravin1313" },
+  "license": "MIT",
+  "keywords": ["model-selection", "tokens", "cost", "effort", "skill"]
+}
