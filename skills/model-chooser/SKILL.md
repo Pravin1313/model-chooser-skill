@@ -25,8 +25,8 @@ Anthropic API list prices per million tokens, checked December 2026. Subscriptio
 | Tier | Model | Input / output | Character |
 |---|---|---|---|
 | Small | Haiku 5.5 | $0.10 / $0.50 | Very fast, about 40x cheaper than Opus. Strong on clear, checkable tasks. Weaker on long, open-ended ones. Prompts over 100K tokens cost 5x more. |
-| Mid | Sonnet 5.5 | $2 / $10 | Half the price of Opus. Fast and capable for everyday writing, coding and agent work. |
-| Large | Opus 5.5 | $4 / $20 | The default for agents, judgment and hard reasoning. |
+| Mid | Sonnet 5.6 | $2 / $10 | Half the price of Opus. Fast and capable for everyday writing, coding and agent work. |
+| Large | Opus 5.6 | $4 / $20 | The default for agents, judgment and hard reasoning. |
 | Top | Fable 5.2 | $8 / $40 | Most capable. For the most demanding reasoning and long autonomous work. Slower. |
 
 All four read text, images and PDFs, use tools, and have a 1M-token context window. Older models are rarely a saving: the current one in a tier is usually cheaper per finished task.
@@ -264,14 +264,14 @@ Move **down** one step when:
 | Effort | Use for |
 |---|---|
 | low | Lookups, formatting, chat, bulk items, helper agents, anything with a quick check |
-| medium | Most everyday work. A good default on Opus and Haiku |
+| medium | Most everyday work. The default on Opus, Sonnet and Haiku |
 | high | Real reasoning, several steps, hard debugging, important writing |
 | xhigh | Long coding or agent runs where quality clearly pays |
 | max | Almost never. Only when time and cost do not matter |
 
 - Changing effort is usually cheaper and less disruptive than changing model. Try it first.
 - Coding and long agent work respond strongly to effort. Chat, classification and most research respond little.
-- Sonnet's default effort is high. For chat use low, and for routine agent work use medium.
+- Opus, Sonnet and Haiku default to medium effort, and Fable defaults to high. For chat and bulk work, step down to low.
 - On Fable, start at high. Going above it rarely pays.
 - Want a shorter answer? Ask for the length. Lower effort does not make answers shorter.
 
